@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ByCyanid.github.io/notes-alune5/sitemap.xml
